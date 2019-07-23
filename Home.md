@@ -6,7 +6,7 @@ As it stands today, upon migrating a UserMailbox to Exchange Online, they will n
 
 Authors:
 
-Ken Sicinski - ken.sicinski@microsoft.com
+Ken Sicinski - ken.sicinski@microsoft.com<br>
 Sandy McGregor - sandy.mcgregor@microsoft.com
 
 DISCLAIMER:
