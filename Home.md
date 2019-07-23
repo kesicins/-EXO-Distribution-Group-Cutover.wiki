@@ -2,7 +2,9 @@ Welcome to the -EXO-Distribution-Group-Cutover wiki!
 
 This project was created to cutover on-premises Exchange Distribution Groups to Exchange Online.
 
-As it stands today, upon migrating a UserMailbox to Exchange Online, they will no longer have membership management functionality to on-premises Distribution Groups which they were an owner of. This process would restore that functionality by recreating the distribution group in Exchange Online.
+As it stands today, upon migrating a UserMailbox to Exchange Online, they will no longer have membership management functionality to on-premises Distribution Groups which they were an owner of. This process would restore that functionality by recreating the distribution group in Exchange Online.<br>
+<br>
+It is highly recommended that you review the Word Document included in the repository prior to running the scripts, as it will give you an understanding of the moving parts. 
 
 Authors:
 
