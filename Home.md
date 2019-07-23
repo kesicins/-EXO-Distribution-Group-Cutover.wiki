@@ -8,8 +8,9 @@ It is highly recommended that you review the Word Document included in the repos
 
 Authors:
 
-Ken Sicinski - ken.sicinski@microsoft.com<br>
-Sandy McGregor - sandy.mcgregor@microsoft.com
+Ken Sicinski - ken.sicinski@microsoft.com - @kesicins
+<br>
+Sandy McGregor - sandy.mcgregor@microsoft.com - @GHSandy
 
 DISCLAIMER:
 THIS CODE IS SAMPLE CODE. THESE SAMPLES ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
