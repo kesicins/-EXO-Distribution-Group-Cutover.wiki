@@ -4,7 +4,7 @@ This project was created to cutover on-premises Exchange Distribution Groups to 
 
 As it stands today, upon migrating a UserMailbox to Exchange Online, they will no longer have membership management functionality to on-premises Distribution Groups which they were an owner of. This process would restore that functionality by recreating the distribution group in Exchange Online.<br>
 <br>
-It is highly recommended that you review the Word Document included in the repository prior to running the scripts, as it will give you an understanding of the moving parts. 
+It is highly recommended that you review the Word Document included in the repository prior to running the scripts to familiarize yourself with the process.
 
 Authors:
 
